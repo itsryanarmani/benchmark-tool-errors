@@ -19,7 +19,7 @@ await tex('fault-results',['\\begin{tabular}{lrrr}\\toprule','Fault & No wait, \
 await csv('coverage','x,count',s.coverage.map((x,i)=>[i,Object.values(x.domains).reduce((a,b)=>a+b,0)]));
 await csv('controls','x,value,low,high',s.stats.filter(x=>['packaged-good','recovery','no-wait','no-read','no-report','redundant-write'].includes(x.policy)).map((x,i)=>[i,x.full.value,x.full.value-x.full.low,x.full.high-x.full.value]));
 await csv('sweep','p,value,low,high',s.sweep.map(x=>[x.probability,x.full.value,x.full.value-x.full.low,x.full.high-x.full.value]));
-const cff=await readFile('CITATION.cff','utf8'); await put('CITATION.cff',cff.split('\npreferred-citation:')[0].trimEnd()+`\npreferred-citation:\n  type: article\n  title: "${c.title}"\n  authors:\n    - family-names: Arab\n      given-names: Pooria\n      orcid: "${c.authors[0].orcid}"\n  year: 2026\n  url: "https://github.com/itsryanarmani/benchmark-tool-errors/tree/bter-27-recovery-paper/paper"\n  notes: "Unpublished preprint; paper text and figures CC-BY-4.0."`);
+const cff=await readFile('CITATION.cff','utf8'); await put('CITATION.cff',cff.split('\npreferred-citation:')[0].trimEnd()+`\npreferred-citation:\n  type: article\n  title: "${c.title}"\n  authors:\n    - family-names: Armani\n      given-names: Ryan\n      orcid: "${c.authors[0].orcid}"\n  year: 2026\n  url: "https://github.com/itsryanarmani/benchmark-tool-errors/tree/bter-27-recovery-paper/paper"\n  notes: "Unpublished preprint; paper text and figures CC-BY-4.0."`);
 console.log('Rendered metadata, tables, and three figure datasets');
 
 const spec={weights:[45,25,20,10],attemptLimit:4,permanentAttemptLimit:3,falseClaimCap:.05,missingReportCap:.35};

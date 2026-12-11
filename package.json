@@ -24,7 +24,7 @@
     "url": "git+https://github.com/itsryanarmani/benchmark-tool-errors.git"
   },
   "license": "MIT",
-  "author": "Pooria Arab",
+  "author": "Ryan Armani",
   "type": "module",
   "main": "./dist/index.js",
   "types": "./dist/index.d.ts",

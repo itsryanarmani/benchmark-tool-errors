@@ -3,8 +3,8 @@ message: "If you use this work, please cite it using the metadata below."
 title: "benchmark-tool-errors"
 type: software
 authors:
-  - family-names: Arab
-    given-names: Pooria
+  - family-names: Armani
+    given-names: Ryan
 version: "0.2.0"
 date-released: 2026-10-16
 license: MIT
@@ -21,8 +21,8 @@ preferred-citation:
   type: article
   title: "Tool Errors: Measuring Safe Recovery from Ambiguous API Failures"
   authors:
-    - family-names: Arab
-      given-names: Pooria
+    - family-names: Armani
+      given-names: Ryan
       orcid: "https://orcid.org/0009-0005-9964-6841"
   year: 2026
   doi: 10.5281/zenodo.23752436
